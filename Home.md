@@ -1,0 +1,3 @@
+Welcome to the ryerson wiki!
+What is [Universities of Canada](https://uofcanada.edu.eg/)
+A Canadian campus hosting top [Canadian Universities](https://uofcanada.edu.eg/) with futuristic programs, The [Universities of Canada in Egypt](https://uofcanada.edu.eg/) opened in 2018 as the first International Branch Campus (IBC) in Egypt. It is the first International Branch Campus in The New Administrative Capital and currently hosting the [University of Prince Edward Island](https://upei.uofcanada.edu.eg/) (UPEI) and [Ryerson University](https://ryerson.uofcanada.edu.eg/).
